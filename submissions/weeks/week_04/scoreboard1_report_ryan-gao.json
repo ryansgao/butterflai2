@@ -1,0 +1,102 @@
+{
+ "student": "Ryan Gao",
+ "variant": "shape-two_sided__width-amplitude",
+ "spec": {
+  "shape": "two_sided",
+  "pooling": "shared",
+  "drift": "exponential",
+  "profile": "gaussian",
+  "width": "amplitude",
+  "gate": "none",
+  "emission": "threshold"
+ },
+ "question": "the same, with ties reverted to the baseline value",
+ "kind": "candidate",
+ "fitted_parameters": 26,
+ "held_out_nll_per_hemicycle_year": -26.31504254439359,
+ "between_hemicycle_spread": 18.37953362390769,
+ "per_hemicycle": {
+  "12N": -3.6910681297965433,
+  "12S": -4.736728117905868,
+  "13N": -10.342509547726536,
+  "13S": -19.131550931107018,
+  "14N": -2.6596483724055466,
+  "14S": -1.4520146543575332,
+  "15N": -14.948043313099895,
+  "15S": -16.757769175422133,
+  "17N": -34.301952865298226,
+  "17S": -36.63106741835997,
+  "18N": -53.0948272243551,
+  "18S": -46.08161014727193,
+  "19N": -62.96516776267167,
+  "19S": -43.86881939979782,
+  "21N": -34.26916420445731,
+  "21S": -34.18462886818056,
+  "23N": -25.911140739909168,
+  "23S": -28.643054926961856
+ },
+ "paired_vs_baseline": {
+  "mean": -0.8758290265290788,
+  "se": 0.3979619681788677,
+  "median": -0.3259573400384177,
+  "better": 16,
+  "of": 18
+ },
+ "ks_median": 0.04097180939036868,
+ "ks_not_rejected": 9,
+ "in_sample_nll": -27.35559261250677,
+ "count_error_percent": 10.555813236119207,
+ "protocol": {
+  "held_out_unit_contributed": [
+   "its own time origin"
+  ],
+  "amplitude_source": "area record",
+  "folds": "leave-one-cycle-out over cycles 12-23 except 16, 20 and 22",
+  "withheld_cycles_touched": false
+ },
+ "fingerprint": {
+  "recipe": {
+   "mesh": [
+    201,
+    241
+   ],
+   "domain": [
+    0.0,
+    60.0
+   ],
+   "window": [
+    -6.0,
+    11.0
+   ],
+   "folds": [
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    23
+   ],
+   "withheld": [
+    16,
+    20,
+    22
+   ],
+   "analysis_set": [
+    12,
+    23,
+    30.0
+   ],
+   "gauge": [
+    1.0,
+    1.0,
+    15.0
+   ],
+   "headline_amplitude": "area record"
+  },
+  "digest": "5e55384fbc54"
+ },
+ "seconds": 43.1685836315155
+}
