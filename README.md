@@ -1,3 +1,41 @@
+# ButterflAI 2.0 — Ryan Gao's fork
+
+My work for [ButterflAI 2.0](https://github.com/SwRI-IDEA-Lab/butterflai2) (NASA COFFIES · SwRI · UC Berkeley SSL):
+sunspot emergence as a spatiotemporal point process, from a counting process to classical and neural models.
+The course's own README follows below.
+
+## Best Scoreboard 1 model
+
+Held-out NLL in nats per hemicycle-year (more negative is better), the Week 4 harness: leave-one-cycle-out over the
+18 development wings, same mesh and fingerprint as the class board.
+
+| Model | Held out | Parameters | Paired against the class champion |
+|---|---|---|---|
+| **Champion + two amplitude knobs + strictly-past history term** | **−31.42** | 49 | **+2.37 ± 0.23, better on 18/18 wings** |
+| Champion + five one-parameter knobs (no history) | −29.43 | 34 | +0.38 ± 0.07, 18/18 (+0.28 after correcting for the search) |
+| Class champion (`CHAMPION_SPEC`) | −29.02 | 29 | — |
+
+- The history term is the Week 6 construction (decaying summaries of the wing's own *strictly past* emergences, own
+  hemisphere), here on a wider grid of decay times and latitude scales chosen on validation cycle 13 only. It makes
+  the model a conditional intensity, so it is not like-for-like with unconditional entries; the second row is.
+- About a third of the gain comes from group pairs one to three solar rotations apart (re-catalogued returns). With
+  those pairs masked the model still gains +1.65 ± 0.19 on 18/18 wings.
+- Checks: rescored on a 401×481 mesh (moves 0.0002), future-leak probe, withheld cycles untouched until the single
+  reveal in Week 8. Reproduce: `submissions/weeks/week_05/best_model/` (`hybrid_best_model.py`, `classical_best_model.py`;
+  `DECISION.md` has every number and every rejected variant).
+
+## Weekly submissions
+
+| Week | Topic | Finding |
+|---|---|---|
+| [01](submissions/weeks/week_01/) | The butterfly as a counting process | Fano factor near 1 in narrow windows and climbing in wide ones: overdispersion from the slowly varying rate. |
+| [02](submissions/weeks/week_02/) | Fitting the emergence rate in 1D | A 1D gamma rate per wing fitted by point-process likelihood, checked by thinning and time-rescaling. |
+| [03](submissions/weeks/week_03/) | Latent belt, 1D to 2D | A latent magnetic belt holds a cycle out at −25.4 nats per hemicycle-year. |
+| [04](submissions/weeks/week_04/) | Scoreboard 1 | Two-sided shape with amplitude-dependent width: −26.3 held out. |
+| [05](submissions/weeks/week_05/) | Neural fields | A neural field told each wing's amplitude ties the parametric champion on held-out cycles; one told nothing loses. |
+
+---
+
 # 🦋 ButterflAI 2.0
 
 **Sunspot emergence as a spatiotemporal point process — classical and AI models**

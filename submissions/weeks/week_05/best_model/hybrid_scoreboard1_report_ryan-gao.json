@@ -1,0 +1,212 @@
+{
+ "student": "Ryan Gao",
+ "variant": "gate-tanh_x__profile-asymmetric__shift-from_amplitude_1p__width-instantaneous+r_mu+dur_q+history_bank_6x3",
+ "spec": {
+  "shape": "gamma",
+  "pooling": "shared",
+  "shift": "from_amplitude_1p",
+  "drift": "exponential",
+  "profile": "asymmetric",
+  "width": "instantaneous",
+  "gate": "tanh_x",
+  "emission": "threshold",
+  "amplitude_map": "logA",
+  "extras": [
+   "r_mu",
+   "dur_q"
+  ],
+  "history": {
+   "tau_days": [
+    2.0,
+    5.0,
+    15.0,
+    30.0,
+    60.0,
+    120.0
+   ],
+   "ell_deg": [
+    1.5,
+    3.0,
+    10.0
+   ],
+   "branching_cap": 0.95,
+   "parents": "the scored wing's own strictly-past events, own hemisphere",
+   "compensator": "closed form"
+  }
+ },
+ "question": "champion + Week 6 history bank (channel set chosen on validation cycle 13 only) + two one-parameter base extras (r_mu, dur_q)",
+ "kind": "candidate (conditional intensity: uses the held-out wing's own past events)",
+ "fitted_parameters": 49,
+ "held_out_nll_per_hemicycle_year": -31.417582859477093,
+ "between_hemicycle_spread": 20.64948773091396,
+ "per_hemicycle": {
+  "12N": -4.396229728573253,
+  "12S": -9.398841695096397,
+  "13N": -14.352632919712917,
+  "13S": -22.303992550640125,
+  "14N": -12.12211599400586,
+  "14S": -7.986374762532471,
+  "15N": -21.482564513096268,
+  "15S": -17.90841125708744,
+  "17N": -37.7908123906638,
+  "17S": -38.973771701090655,
+  "18N": -56.20955349134806,
+  "18S": -47.69789566866264,
+  "19N": -85.14814613615668,
+  "19S": -53.84435770339625,
+  "21N": -36.01905872394534,
+  "21S": -38.26343776256636,
+  "23N": -27.57513641010318,
+  "23S": -34.04315806191
+ },
+ "per_hemicycle_401x481": {
+  "12N": -4.396020478974799,
+  "12S": -9.398618494192787,
+  "13N": -14.352425613385853,
+  "13S": -22.30377185293755,
+  "14N": -12.121908378935037,
+  "14S": -7.986178180535423,
+  "15N": -21.482347949923874,
+  "15S": -17.90819823750135,
+  "17N": -37.79059663987796,
+  "17S": -38.97356577167271,
+  "18N": -56.20932892148079,
+  "18S": -47.69766326069139,
+  "19N": -85.14789650903113,
+  "19S": -53.844125247174304,
+  "21N": -36.018840990553656,
+  "21S": -38.26321968410591,
+  "23N": -27.57491168705467,
+  "23S": -34.04292772529637
+ },
+ "held_out_nll_401x481": -31.41736364574031,
+ "paired_vs_baseline": {
+  "mean": -5.97836934161257,
+  "se": 1.5277392219091832,
+  "median": -3.846684580727505,
+  "better": 18,
+  "of": 18
+ },
+ "paired_vs_champion": {
+  "mean": -2.3707628151419122,
+  "se": 0.22903301423628372,
+  "median": -1.9993412847861247,
+  "better": 18,
+  "of": 18
+ },
+ "champion_per_hemicycle_this_machine": {
+  "12N": -0.9500924861069426,
+  "12S": -6.921230761063712,
+  "13N": -12.292806470280485,
+  "13S": -20.473587023235904,
+  "14N": -8.462761072044968,
+  "14S": -5.8914468691273685,
+  "15N": -19.638460074264813,
+  "15S": -16.154665370060776,
+  "17N": -35.851956270523985,
+  "17S": -37.895353009095516,
+  "18N": -54.30532108658551,
+  "18S": -46.14590934429083,
+  "19N": -80.31594441381151,
+  "19S": -51.21514981564161,
+  "21N": -34.67839394553586,
+  "21S": -35.518161130548684,
+  "23N": -25.767471318773204,
+  "23S": -30.36405033704162
+ },
+ "ks_median": 0.027895229937378252,
+ "ks_not_rejected": 15,
+ "in_sample_nll": -31.931880681922387,
+ "in_sample_nll_note": "mean over the 9 folds of the training-wing NLL per hemicycle-year (a history model has no single all-data fit)",
+ "fold_in_sample_nll": {
+  "12": -34.961513253096584,
+  "13": -33.61283072656485,
+  "14": -34.548759323446774,
+  "15": -33.41838693707967,
+  "17": -31.07619963574936,
+  "18": -29.379283728680377,
+  "19": -27.170603402699697,
+  "21": -31.21331716964343,
+  "23": -32.00603196034071
+ },
+ "branching_ratio": {
+  "12": 0.4771211717277751,
+  "13": 0.47543040952187576,
+  "14": 0.4757766898595883,
+  "15": 0.47723688262162994,
+  "17": 0.49830241377609635,
+  "18": 0.4761307093213885,
+  "19": 0.4825687300598059,
+  "21": 0.48617866931288567,
+  "23": 0.47418847084215315
+ },
+ "count_error_percent": 5.588129810419423,
+ "plausibility_cycle_19": [
+  {
+   "hemicycle": "19N",
+   "observed": 1590,
+   "predicted": 1485.4636793374682,
+   "simulated": 1365
+  },
+  {
+   "hemicycle": "19S",
+   "observed": 1121,
+   "predicted": 1172.5844769768373,
+   "simulated": 1281
+  }
+ ],
+ "protocol": {
+  "held_out_unit_contributed": [
+   "its own time origin",
+   "its own strictly-past events (history term, own hemisphere)"
+  ],
+  "amplitude_source": "area record",
+  "folds": "leave-one-cycle-out over cycles 12-23 except 16, 20 and 22",
+  "withheld_cycles_touched": false
+ },
+ "fingerprint": {
+  "recipe": {
+   "mesh": [
+    201,
+    241
+   ],
+   "domain": [
+    0.0,
+    60.0
+   ],
+   "window": [
+    -6.0,
+    11.0
+   ],
+   "folds": [
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    23
+   ],
+   "withheld": [
+    16,
+    20,
+    22
+   ],
+   "analysis_set": [
+    12,
+    23,
+    30.0
+   ],
+   "gauge": [
+    1.0,
+    1.0,
+    15.0
+   ],
+   "headline_amplitude": "area record"
+  },
+  "digest": "5e55384fbc54"
+ },
+ "seconds": 558.1805021762848
+}

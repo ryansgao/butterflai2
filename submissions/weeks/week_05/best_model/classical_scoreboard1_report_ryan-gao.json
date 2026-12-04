@@ -1,0 +1,176 @@
+{
+ "student": "Ryan Gao",
+ "variant": "gate-tanh_x__profile-asymmetric__shift-from_amplitude_1p__width-instantaneous__extras-r_mu+dur_q+r_mu2+mua_q+r_q",
+ "spec": {
+  "shape": "gamma",
+  "pooling": "shared",
+  "shift": "from_amplitude_1p",
+  "drift": "exponential",
+  "profile": "asymmetric",
+  "width": "instantaneous",
+  "gate": "tanh_x",
+  "emission": "threshold",
+  "amplitude_map": "logA",
+  "extras": [
+   "r_mu",
+   "dur_q",
+   "r_mu2",
+   "mua_q",
+   "r_q"
+  ]
+ },
+ "question": "does the belt's asymmetry change with its latitude, and does a weak cycle's envelope last longer, once the champion is in?",
+ "kind": "candidate",
+ "fitted_parameters": 34,
+ "held_out_nll_per_hemicycle_year": -29.42546093202171,
+ "between_hemicycle_spread": 20.576926534343773,
+ "per_hemicycle": {
+  "12N": -1.5074814689077063,
+  "12S": -7.158466134127714,
+  "13N": -12.673498895672799,
+  "13S": -20.874131771303148,
+  "14N": -8.93439811951597,
+  "14S": -6.191750234859683,
+  "15N": -19.933747006151233,
+  "15S": -16.5316528874704,
+  "17N": -36.01561650024052,
+  "17S": -38.126703895371755,
+  "18N": -54.44731366927869,
+  "18S": -46.711064879718045,
+  "19N": -81.7199805072834,
+  "19S": -51.57070584421787,
+  "21N": -34.88784187645967,
+  "21S": -35.88751736561741,
+  "23N": -26.0748536342124,
+  "23S": -30.411572085982403
+ },
+ "paired_vs_baseline": {
+  "mean": -3.986247414157187,
+  "se": 1.418213526524416,
+  "median": -2.0050991759924965,
+  "better": 16,
+  "of": 18
+ },
+ "ks_median": 0.04212270072836538,
+ "ks_not_rejected": 10,
+ "in_sample_nll": -30.6188651269095,
+ "count_error_percent": 10.615820501202357,
+ "protocol": {
+  "held_out_unit_contributed": [
+   "its own time origin"
+  ],
+  "amplitude_source": "area record",
+  "folds": "leave-one-cycle-out over cycles 12-23 except 16, 20 and 22",
+  "withheld_cycles_touched": false
+ },
+ "fingerprint": {
+  "recipe": {
+   "mesh": [
+    201,
+    241
+   ],
+   "domain": [
+    0.0,
+    60.0
+   ],
+   "window": [
+    -6.0,
+    11.0
+   ],
+   "folds": [
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    23
+   ],
+   "withheld": [
+    16,
+    20,
+    22
+   ],
+   "analysis_set": [
+    12,
+    23,
+    30.0
+   ],
+   "gauge": [
+    1.0,
+    1.0,
+    15.0
+   ],
+   "headline_amplitude": "area record"
+  },
+  "digest": "5e55384fbc54"
+ },
+ "seconds": 495.1,
+ "paired_vs_champion": {
+  "champion": "gate-tanh_x__profile-asymmetric__shift-from_amplitude_1p__width-instantaneous",
+  "champion_held_out": -29.04682004433518,
+  "mean": -0.3786408876865289,
+  "se": 0.06831935743874115,
+  "median": -0.3314691720077274,
+  "better": 18,
+  "of": 18,
+  "per_hemicycle": {
+   "12N": -0.5573889828007637,
+   "12S": -0.237235373064002,
+   "13N": -0.3806924253923132,
+   "13S": -0.4005447480672437,
+   "14N": -0.47163704747100255,
+   "14S": -0.3003033657323142,
+   "15N": -0.2952869318864195,
+   "15S": -0.3769875174096242,
+   "17N": -0.16366022971653393,
+   "17S": -0.231350886276239,
+   "18N": -0.1419925826931845,
+   "18S": -0.5651555354272162,
+   "19N": -1.4040360934718876,
+   "19S": -0.35555602857625956,
+   "21N": -0.2094479309238082,
+   "21S": -0.3693562350687287,
+   "23N": -0.30738231543919525,
+   "23S": -0.04752174894078465
+  }
+ },
+ "fitted_values": {
+  "shape": {
+   "0": 7.3138424718757005,
+   "1": 0.917738963443127
+  },
+  "stages": {
+   "shift": [
+    -1.3900877657881834
+   ],
+   "drift": [
+    12.918071233082141,
+    7.3926687634918675
+   ],
+   "profile": [
+    1.5437247552426037
+   ],
+   "width": [
+    5.106270060877368,
+    0.28939802485617305
+   ],
+   "gate": [
+    12.597665629312356,
+    0.69008226813312
+   ],
+   "emission": []
+  },
+  "extras": {
+   "r_mu": 0.4345082230206624,
+   "dur_q": -0.14844073526037926,
+   "r_mu2": 0.8436343737378229,
+   "mua_q": -0.10533550047054188,
+   "r_q": 0.10644173797967532
+  },
+  "c": 0.0005719847171057171,
+  "a_ref": 18844.65531509453
+ }
+}
