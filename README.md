@@ -1,4 +1,4 @@
-# ButterflAI 2.0 — Ryan Gao's fork
+# ButterflAI 2.0
 
 My work for [ButterflAI 2.0](https://github.com/SwRI-IDEA-Lab/butterflai2) (NASA COFFIES · SwRI · UC Berkeley SSL):
 sunspot emergence as a spatiotemporal point process, from a counting process to classical and neural models.
@@ -192,19 +192,6 @@ jupyter lab
 ```
 
 The same setup cell detects that it is running locally and uses your clone.
-
----
-
-## For participants
-
-- **Returning from 1.0?** Week 1's recap is your Weeks 1–7 compressed into runnable code. Skim it and go
-  straight to the tasks; the scoreboards have harder variants waiting for you.
-- **New to ButterflAI?** Week 1 hands you a working 1.0 model in the first session. Run it, read it, and
-  ask about anything that doesn't make sense — everything after it builds on that vocabulary.
-- **Joining late?** Week 5 opens with the same given-code preamble as Week 1.
-- **Tasks are numbered continuously** across the whole program. Unfinished tasks raise
-  `NotImplementedError("Task N: ...")` and are followed by a `# Reference workflow:` block describing the steps.
-- **Weekly pushes are your progress reports.** Commit early and often.
 
 ---
 
