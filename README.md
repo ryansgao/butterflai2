@@ -33,6 +33,7 @@ Held-out NLL in nats per hemicycle-year (more negative is better), the Week 4 ha
 | [03](submissions/weeks/week_03/) | Latent belt, 1D to 2D | A latent magnetic belt holds a cycle out at −25.4 nats per hemicycle-year. |
 | [04](submissions/weeks/week_04/) | Scoreboard 1 | Two-sided shape with amplitude-dependent width: −26.3 held out. |
 | [05](submissions/weeks/week_05/) | Neural fields | A neural field told each wing's amplitude ties the parametric champion on held-out cycles; one told nothing loses. |
+| [06](submissions/weeks/week_06/) | Does emergence have memory? | A strictly-past history term on the champion gains about 2.6 nats held out; a neural field gains less. |
 
 ---
 
